@@ -1,0 +1,12 @@
+# Arabic strings for Rails i18n
+ar:
+  lazy_load_history:
+    button_show_more: عرض المزيد
+    title_button_show_more: عرض المزيد من السجل (Shift + نقرة لتحميل كل الباقي)
+    loading: جارٍ التحميل...
+    error: فشل تحميل السجل
+    remaining_items_count: "%{count} سجل"
+    settings:
+      initial_load_count: عدد سجلات التاريخ المعروضة أولاً
+      load_count: عدد سجلات التاريخ في كل تحميل
+      max_load_per_request: أقصى عدد سجلات تاريخ في الطلب الواحد
